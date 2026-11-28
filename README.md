@@ -65,6 +65,18 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashirari1&layout=compact&theme=tokyonight" alt="Most Used Languages">
 </p>
 
+## 🧊 My 3D Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mubashirari1/mubashirari1/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph">
+</p>
+
+## 🐍 Watch the Snake Eat My Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mubashirari1/mubashirari1/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
+</p>
+
 ## 📫 Reach Me
 
 - 🌐 Stores: [Ferit Store](https://ferit-store.onrender.com) · [Bag Birds](https://bagbirds.onrender.com)
